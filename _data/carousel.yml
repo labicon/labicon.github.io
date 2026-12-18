@@ -1,4 +1,7 @@
 images:
+  - image: assets/img/carousel/2026-outstanding-faculty-advisor-award.jpg
+    label: "Outstanding Faculty Advisor Award!"
+
   - image: assets/img/carousel/2026-11-05_BARS_Planning.jpg
     label: "BARS Planning 2026"
 
